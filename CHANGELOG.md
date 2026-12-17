@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [unreleased] - YYYY-MM-DD
 
+## [1.23] - 2026-12-16
+### Changes
+- Update nginx from 1.30.7 to 1.30.9. ([#171](https://github.com/heroku/heroku-buildpack-nginx/pull/171))
+- Update headers-more-nginx-module from 0.41 to 0.42. ([#171](https://github.com/heroku/heroku-buildpack-nginx/pull/171))
+
 ## [1.22] - 2026-11-19
 ### Changes
 - Update nginx from 1.30.6 to 1.30.7. ([#169](https://github.com/heroku/heroku-buildpack-nginx/pull/169))
